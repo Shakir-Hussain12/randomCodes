@@ -14,7 +14,7 @@ const findUniqueNumber = (arr, method = 2) => {
 
         for (let num in numCount) {
             if (numCount[num] === 1) { //check for number with count 1
-                return Number(num);
+                return Number(num); //return the output
             }
         }
     }
@@ -25,7 +25,7 @@ const findUniqueNumber = (arr, method = 2) => {
         uniqueNum ^= num; //XOR operation: same numbers cancel out, leaving the unique number
     }
 
-    return uniqueNum; // This will return the unique number
+    return uniqueNum; // return the output
 }
 
-console.log(findUniqueNumber(array)); // Output: 2
+console.log(findUniqueNumber(array));
